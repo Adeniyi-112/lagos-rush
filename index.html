@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Lagos Rush - dodge traffic, collect coins and race through Lagos.">
+  <title>Lagos Rush | Vision Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Lagos Rush home">LAGOS<span>RUSH</span></a>
+    <div class="coin-pill" aria-label="Coins collected">🪙 <span id="coins">0</span></div>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <p class="eyebrow">VISION STUDIO PRESENTS</p>
+      <h1>Lagos Rush</h1>
+      <p class="subtitle">Own the streets. Beat the traffic.</p>
+    </section>
+
+    <section class="stats" aria-label="Game statistics">
+      <div class="stat"><span>SCORE</span><strong id="score">0</strong></div>
+      <div class="stat"><span>BEST</span><strong id="best">0</strong></div>
+      <div class="stat"><span>SPEED</span><strong id="speed">1.0x</strong></div>
+    </section>
+
+    <section class="game-shell" aria-label="Lagos Rush game">
+      <canvas id="gameCanvas" aria-label="Racing game. Use the left and right buttons to change lanes."></canvas>
+      <div class="overlay" id="overlay">
+        <div class="overlay-card">
+          <div class="hero-car" aria-hidden="true">🏎️</div>
+          <p class="eyebrow">LAGOS IS CALLING</p>
+          <h2 id="overlayTitle">READY TO RUSH?</h2>
+          <p id="overlayText">Dodge traffic, collect coins and see how far you can go.</p>
+          <button class="start-button" id="startBtn">START GAME</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Driving controls">
+      <button class="control-button" id="leftBtn" type="button" aria-label="Move left">←</button>
+      <button class="control-button" id="rightBtn" type="button" aria-label="Move right">→</button>
+    </section>
+    <p class="hint">Tap the arrows or use your keyboard arrow keys to change lanes.</p>
+  </main>
+
+  <footer>© 2026 LAGOS RUSH · VISION STUDIO</footer>
+  <script src="game.js"></script>
+</body>
+</html>
